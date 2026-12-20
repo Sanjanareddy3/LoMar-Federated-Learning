@@ -1,2 +1,45 @@
 # created by virtualenv automatically
 *
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Generated model files
+*.hdf5
+*.h5
+*.pckl
+*.pkl
+
+# Large datasets
+Dataset/*.csv
+
+# Temporary files
+test.hdf5
+*.log
+*.tmp
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python build files
+build/
+dist/
+*.egg-info/
