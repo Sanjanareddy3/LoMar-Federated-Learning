@@ -1,7 +1,2 @@
-__pycache__/
-*.pyc
-*.hdf5
-*.pckl
-test.hdf5
-Dataset/*.csv
-.env
+# created by virtualenv automatically
+*
